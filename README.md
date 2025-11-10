@@ -61,15 +61,3 @@ Os dados são **sintéticos**, porém baseados em valores de referência proveni
 Além disso, foi gerado um **gráfico comparativo**, permitindo observar a relação entre os indicadores.
 
 ---
-
-## ▶️ Como Executar o Projeto
-
-```bash
-# Clone o repositório
-git clone https://github.com/seuusuario/nomedorepositorio.git
-
-# Acesse a pasta do projeto
-cd nomedorepositorio
-
-# Execute o script
-python analise_sustentabilidade.py
